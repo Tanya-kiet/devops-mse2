@@ -1,0 +1,13 @@
+mkdir nodejs-api
+cd nodejs-api
+
+npm init -y
+
+npm install express
+npm install -D @types/express
+
+nano index.js
+
+node index.js
+
+curl http://localhost:8080/health
